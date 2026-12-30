@@ -3,8 +3,6 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 import dotenv from "dotenv";
 dotenv.config();
-import dns from "dns";
-dns.setServers([process.env.DS1, process.env.DS2]);
 
 const PORT = process.env.PORT || 3000;
 const app = express();
