@@ -4,7 +4,7 @@ An AI-powered Netflix-inspired movie discovery platform built with **React, Redu
 
 ## 🚀 Live Demo
 
-🔗 **Live:** https://netflix-gpt-uxpn.vercel.app
+🔗 **Live:** https://netflix-gpt-seven-khaki.vercel.app/
 
 ## ✨ Features
 
